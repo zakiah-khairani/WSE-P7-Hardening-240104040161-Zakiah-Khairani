@@ -1,0 +1,22 @@
+{
+  "name": "p7-hardening-240104040161",
+  "version": "1.0.0",
+  "description": "Praktikum 7 WSE: hardening Express (Helmet, CORS, rate limit, morgan, error handler, monitoring)",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "2.8.6",
+    "dotenv": "18.0.10",
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.5",
+    "helmet": "8.3.0",
+    "morgan": "1.12.1"
+  }
+}
